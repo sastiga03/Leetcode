@@ -1,22 +1,22 @@
 class Solution {
     public int countGoodSubstrings(String s) {
-        int left=0;
-        int right=0;
-        int count=0;
-        HashSet<Character> set=new HashSet<>();
-        while(right<s.length()){
-            set.add(s.charAt(right));
-            if(right-left+1==3){
-                if(set.size()==3){
+        int a=0;
+        for(int i=0;i<s.length()-2;i++){
+            HashSet<Character>set=new HashSet<>();
+            int count=0;
+            for(int j=i;j<i+3;j++){
+                if(set.contains(s.charAt(j))){
+                    break;
+                }
+                else{
+                    set.add(s.charAt(j));
                     count++;
                 }
-                set.clear();
-                left++;
-                set.add(s.charAt(left));
-                set.add(s.charAt(left+1));
             }
-            right++;
+            if(count==3){
+                a++;
+            }
         }
-        return count;
+        return a;
     }
 }
