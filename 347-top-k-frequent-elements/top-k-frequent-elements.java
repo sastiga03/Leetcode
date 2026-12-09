@@ -19,7 +19,6 @@ class Solution {
             ans.add(key);
             map.remove(key);
         }
-        System.out.print(ans);
         int[] arr = new int[ans.size()];
         for (int i = 0; i < n; i++) {
             arr[i] = ans.get(i);
