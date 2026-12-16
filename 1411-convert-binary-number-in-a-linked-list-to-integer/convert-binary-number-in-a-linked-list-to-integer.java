@@ -17,9 +17,10 @@ class Solution {
             node=node.next;
         }
         int sum=0;
+        int n=s.length()-1;
         for(int i=0;i<s.length();i++){
             if(s.charAt(i)=='1'){
-            sum+=Math.pow(2,s.length()-1-i);
+            sum+=Math.pow(2,n-i);
         }
         }
         return sum;
