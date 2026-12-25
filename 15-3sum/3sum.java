@@ -1,6 +1,6 @@
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
-        List<List<Integer>> arr=new ArrayList<>();
+       List<List<Integer>> arr=new ArrayList<>();
         Arrays.sort(nums);
         int left=0;
         int right=0;
@@ -32,7 +32,6 @@ class Solution {
                 else{
                     right--;
                 }
-                
             }
         }
         return arr;
